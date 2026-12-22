@@ -33,6 +33,14 @@ This is a functional, local-first MVP designed for operations teams and software
 
 `Load manifest + source + output → choose shared ID → reconcile → review evidence`
 
+## Engineering review: reconciling automation evidence
+
+- Run the healthy example, then switch to the mismatch fixture. Compare the source and output ID multiplicities rather than relying on a reported success count.
+- Inspect timeline ordering and the declared SHA-256 comparison when provided; a matching digest shows file consistency with that declaration, not independent authenticity.
+- Review [analysis and routes](app.py), [parsing and exports](common.py), [test cases](tests/) and [computed example report](docs/demo-results.json). Export the exceptions and retain the underlying evidence for investigation.
+
+This workflow deliberately distinguishes reconciliation, run reporting and downstream system acceptance.
+
 ## Screenshots and interface
 
 The dashboard includes interactive KPIs, visual summaries, navigation, file imports, review filters, export controls and local run history. The figure above displays results calculated from the included fictional dataset.
