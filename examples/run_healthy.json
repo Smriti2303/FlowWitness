@@ -1,0 +1,37 @@
+{
+  "name": "Fictional invoice import",
+  "reported_status": "success",
+  "processed_records": 30,
+  "source_sha256": "3c45bd40f7b900176cfb59d6f47ab81cc4458b13803a9c74f5e562abbc9f3da1",
+  "output_sha256": "3c45bd40f7b900176cfb59d6f47ab81cc4458b13803a9c74f5e562abbc9f3da1",
+  "steps": [
+    {
+      "name": "Receive source file",
+      "status": "success",
+      "start": "2026-12-22T06:00:00+05:30",
+      "end": "2026-12-22T06:00:04+05:30",
+      "message": "Source export received."
+    },
+    {
+      "name": "Validate source records",
+      "status": "success",
+      "start": "2026-12-22T06:00:04+05:30",
+      "end": "2026-12-22T06:00:09+05:30",
+      "message": "Validation report recorded."
+    },
+    {
+      "name": "Automated processing",
+      "status": "success",
+      "start": "2026-12-22T06:00:09+05:30",
+      "end": "2026-12-22T06:00:27+05:30",
+      "message": "Bot reports every record completed."
+    },
+    {
+      "name": "Write result file",
+      "status": "success",
+      "start": "2026-12-22T06:00:27+05:30",
+      "end": "2026-12-22T06:00:29+05:30",
+      "message": "Result exported."
+    }
+  ]
+}

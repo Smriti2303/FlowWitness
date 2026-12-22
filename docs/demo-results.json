@@ -1,0 +1,94 @@
+{
+  "run_name": "Fictional invoice import",
+  "reported_status": "success",
+  "verdict": "Mismatch",
+  "source_rows": 30,
+  "output_rows": 29,
+  "verified": 27,
+  "coverage": 90.0,
+  "missing": 2,
+  "extra": 1,
+  "issues": [
+    {
+      "key": "INV-0008",
+      "expected": 1,
+      "actual": 0,
+      "issue": "Missing output record"
+    },
+    {
+      "key": "INV-0012",
+      "expected": 1,
+      "actual": 2,
+      "issue": "Duplicate output ID"
+    },
+    {
+      "key": "INV-0012",
+      "expected": 1,
+      "actual": 2,
+      "issue": "Unexpected or extra output record"
+    },
+    {
+      "key": "INV-0023",
+      "expected": 1,
+      "actual": 0,
+      "issue": "Missing output record"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Receive source file",
+      "status": "success",
+      "start": "2026-12-22T06:00:00+05:30",
+      "end": "2026-12-22T06:00:04+05:30",
+      "seconds": 4.0,
+      "message": "Source export received.",
+      "problems": []
+    },
+    {
+      "name": "Validate source records",
+      "status": "success",
+      "start": "2026-12-22T06:00:04+05:30",
+      "end": "2026-12-22T06:00:09+05:30",
+      "seconds": 5.0,
+      "message": "Validation report recorded.",
+      "problems": []
+    },
+    {
+      "name": "Automated processing",
+      "status": "success",
+      "start": "2026-12-22T06:00:09+05:30",
+      "end": "2026-12-22T06:00:27+05:30",
+      "seconds": 18.0,
+      "message": "Bot reports every record completed.",
+      "problems": []
+    },
+    {
+      "name": "Write result file",
+      "status": "success",
+      "start": "2026-12-22T06:00:27+05:30",
+      "end": "2026-12-22T06:00:29+05:30",
+      "seconds": 2.0,
+      "message": "Result exported.",
+      "problems": []
+    }
+  ],
+  "timeline_issues": 0,
+  "declared_processed": 30,
+  "count_conflict": true,
+  "hashes": {
+    "source": {
+      "actual": "3c45bd40f7b900176cfb59d6f47ab81cc4458b13803a9c74f5e562abbc9f3da1",
+      "declared": "3c45bd40f7b900176cfb59d6f47ab81cc4458b13803a9c74f5e562abbc9f3da1",
+      "status": "Match"
+    },
+    "output": {
+      "actual": "03865285405e5816f2de83695a16a62f0437ca78b47ffb55830b1bf634aff7b7",
+      "declared": "03865285405e5816f2de83695a16a62f0437ca78b47ffb55830b1bf634aff7b7",
+      "status": "Match"
+    }
+  },
+  "key": "Record ID",
+  "scope": "Unique ID reconciliation, declared timeline and optional hash comparison. Not proof of downstream posting or semantic correctness.",
+  "id": "4800ad30bb5d4863",
+  "created": "2026-12-22T09:30:33+00:00"
+}
